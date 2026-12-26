@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="扬州地铁一号线（扬泰线）个人规划工作台，记录线路基线、站点、机场支线与远期展望。">
+  <title>扬州地铁一号线 · 规划工作台</title>
+  <link rel="stylesheet" href="./styles.css">
+  <link rel="icon" href="./favicon.svg" type="image/svg+xml">
+</head>
+<body>
+<header class="topbar">
+  <div class="top-inner">
+    <a class="back" data-parent-link href="https://planning-projects.delightfulcord64.chatgpt.site/">‹ 规划项目</a>
+    <a class="brand" href="#overview"><span class="line-symbol">1</span><span>扬州地铁一号线</span></a>
+    <nav aria-label="页面导航"><a href="#stations">站点</a><a href="#decisions">方案沿革</a><a href="#future">远期展望</a><a href="#research">研究与记录</a></nav>
+  </div>
+</header>
+<main>
+<section class="intro" id="overview">
+  <div class="eyebrow"><span class="status-dot"></span> 个人规划 · 主线基本确定</div>
+  <div class="intro-row">
+    <div><h1>扬泰线</h1><p class="subtitle">扬州西站 — 江都 — 泰州南站</p></div>
+    <div class="version">方案基线<br><strong>2026 年 12 月</strong></div>
+  </div>
+  <p class="lead">以文昌路串联扬州主城，以江都老城接续泰州，城市段密集覆盖、城际段高速直达。规划以扬泰市区合并为前提，并非已获批的官方线路。</p>
+  <div class="numbers">
+    <div><strong>70.7<span> km</span></strong><label>主线长度</label></div>
+    <div><strong>35<span> 座</span></strong><label>主线站点 · 含暂定江都路</label></div>
+    <div><strong>2.08<span> km</span></strong><label>平均站距</label></div>
+    <div><strong>约 12<span> km</span></strong><label>机场支线</label></div>
+  </div>
+</section>
+<section class="routeboard" aria-label="线路概览">
+  <div class="routeheader"><div><h2>一线串联三座城区</h2><small>线路关系示意 · 非地理比例</small></div><span class="route-key"><i></i> 主线 &nbsp; <i class="branch-key"></i> 机场支线</span></div>
+  <div class="route-scroll">
+    <div class="route-inner">
+      <div class="branch"><div class="airport-node"><span class="airport-icon">✈</span><b>扬州泰州国际机场</b><small>宜陵接入 · 约12 km</small></div><div class="branch-line"></div></div>
+      <div class="rail">
+        <div class="anchor"><span class="dot"></span><b>扬州西站</b><small>0</small></div>
+        <div class="anchor"><span class="dot"></span><b>文昌阁</b><small>7.8</small></div>
+        <div class="anchor"><span class="dot"></span><b>扬州东站</b><small>17.0</small></div>
+        <div class="anchor"><span class="dot"></span><b>江都</b><small>19.1–24.0</small></div>
+        <div class="anchor hub"><span class="dot"></span><b>宜陵</b><small>34.7</small></div>
+        <div class="anchor"><span class="dot"></span><b>郭村</b><small>47.0</small></div>
+        <div class="anchor"><span class="dot"></span><b>泰州主城</b><small>55.6–66.9</small></div>
+        <div class="anchor"><span class="dot"></span><b>泰州南站</b><small>70.7 km</small></div>
+      </div>
+      <div class="segments"><span>扬州主城区 · 地下</span><span>江都 · 地下</span><span>城际区间 · 拟高架为主</span><span>泰州主城区 · 地下</span></div>
+    </div>
+  </div>
+</section>
+<section id="stations">
+  <div class="section-head"><div><h2>站点与线路走向</h2><p>最新讨论方案：取消仙城路，江都路暂定补入。点击区段筛选完整站表。</p></div><button id="csv" class="secondary">导出站表 CSV</button></div>
+  <div class="station-panel">
+    <div class="station-control"><div id="filters" class="filters" role="group" aria-label="筛选区段"></div><input id="search" type="search" placeholder="搜索站名" aria-label="搜索站名"></div>
+    <div class="table-wrap"><table><thead><tr><th class="no">序号</th><th>车站</th><th class="align-right">累计里程 km</th><th class="align-right">上站站距 km</th><th>规划要点</th></tr></thead><tbody id="station-body"></tbody></table><div id="empty" hidden>没有符合条件的车站。</div></div>
+    <div class="table-foot" id="table-foot"></div>
+  </div>
+  <div class="subgrid">
+    <article class="simple-card"><h3>扬州、江都</h3><p>文昌路贯通西区、明月湖、老城及广陵新城；人才公园后以隧道跨廖家沟进入扬州东站。随后北偏，经金湾、西城、七闸桥、东方红路、利民南路和江都体育中心，向东出城。</p></article>
+    <article class="simple-card"><h3>宜陵至泰州</h3><p>江都区文化馆后沿 G328 走廊，宜陵站设在 G328 与双陵公路交界附近；主线转向郭村、九龙。泰州绕古城外围走，覆盖城东、高教区、万达、文化中心、金融广场、人民医院及泰州南站。</p></article>
+  </div>
+  <div class="airport-panel"><div class="branch-title"><span class="branch-icon">✈</span><div><h3>机场支线</h3><p>宜陵 — G328 — S264 — 扬泰机场，约 12 km</p></div></div><div class="ops"><div><b>主线</b><span>扬州西站 — 泰州南站</span></div><div><b>扬州交路</b><span>扬州方向 — 宜陵 — 机场</span></div><div><b>泰州交路</b><span>泰州方向 — 宜陵 — 机场</span></div></div><p class="note">两方向机场列车均在宜陵停靠；接轨方式、越行条件、快慢车频率仍须工程与运营论证。含支线线路总长约82.7 km。</p></div>
+</section>
+<section id="decisions">
+  <div class="section-head"><div><h2>方案沿革</h2><p>不重新推翻已经确定的走向，集中保留真正影响线位与服务的决策。</p></div></div>
+  <div class="decisions">
+    <article class="decision-card decided"><h3><span class="label">已确定</span> 规划基线</h3><ul><li>1号线沿扬州文昌路，以市区地铁标准设站，城际区间按市域铁路标准组织。</li><li>江都段从扬州东站北偏进入金湾与江都西城，再经七闸桥与江都老城。</li><li>金湾站设金湾路与江桥路交叉处；西城站设工农西路与庄台路交叉处。</li><li>取消仙城路站，利民南路至江都体育中心间距调整为 1.4 km。</li><li>宜陵、郭村、九龙三站保留，宜陵引出机场支线。</li><li>泰州采用城东与海陵南路走廊，保留人民医院、泰州南站。</li></ul></article>
+    <article class="decision-card pending"><h3><span class="label">待论证</span> 少量未定事项</h3><ul><li>江都路站暂定 10.6 km，需确认文昌中路与江都路站位、独立服务半径与施工条件。</li><li>江都老城区盾构线位：站体轴向、转弯半径、既有建筑及过河条件。</li><li>机场支线接轨方式与双向列车组织。</li><li>泰州高教区、人民医院至泰州南站区段的精确位置及工程方式。</li><li>快慢车方案、越行位置，以及与二三号线换乘条件。</li></ul></article>
+    <article class="decision-card rejected"><h3><span class="label">放弃 / 不优先</span> 备选方案</h3><ul><li>仙城路独立站：相邻 800 m、600 m，重复覆盖较多。</li><li>江都火车站：普速宁启线接驳价值有限，现阶段不设站。</li><li>原扬泰线穿江都新城后北上的走向：划给未来二号线研究，主线承担老城快速连接。</li><li>泰州天德湖西线：医院覆盖与直角折线代价较大，现阶段不替代东线。</li><li>江都汽车客运站、妇幼保健院附近：偏城郊建材物流区，不列入当前站表。</li></ul></article>
+  </div>
+  <div class="history"><h3>关键修订</h3><div><span>初方案</span><p>文昌东路—江都新城—龙川路—宜陵；泰州南端东、西走廊比选。</p></div><div><span>双线统筹</span><p>扬泰线转向江都西城和老城；新线预期经扬州东站和江都新城，在江都进一步换乘。</p></div><div><span>最新站表</span><p>删除仙城路，保留江都金湾、西城两站；提出江都路增站。主线 35 站含 1 站暂定。</p></div></div>
+</section>
+<section id="future">
+  <div class="section-head"><div><h2>远期线网展望</h2><p>不提前锁定站点和线位，只明确服务方向与换乘逻辑。</p></div></div>
+  <div class="future-grid">
+    <article class="future-card"><div class="future-title"><span class="line-symbol l2">2</span><div><h3>二号线 · 北线与江都新城</h3><small>暂定编号 · 研究构想</small></div></div><div class="future-route"><span>扬州西站</span><span>江平快速路西北片区</span><span>蜀冈、二十四桥</span><span>城北</span><span>扬州东站（换乘1号线）</span><span>生态科技城</span><span>江都新城</span></div><p>拟南北向进入扬州东站，再向南服务生态科技城、江广中心。进入江都新城后，研究经新都路或龙川路北上并向西覆盖，与1号线再次换乘。</p></article>
+    <article class="future-card"><div class="future-title"><span class="line-symbol l3">3</span><div><h3>三号线 · 扬州半环线</h3><small>暂定编号 · 研究构想</small></div></div><div class="future-route third"><span>蜀冈（换乘2号线）</span><span>维扬、邗江老中心</span><span>主城区南部走廊（待研究）</span><span>徐凝门、东关街</span></div><p>承担扬州主城区南北向及环向交通，补充一号线文昌路东西轴。南部连接方式和东翼站点不预先确定。</p></article>
+  </div>
+  <article class="stance"><div class="stance-tag">规划立场</div><h3>支持扬泰市区合并。</h3><p>扬泰两地市区相距较近，却长期各自承担地级行政资源配置及高等级公共服务建设。支持以实际行政区划重组推动统一规划，而非只靠口号式融合；整合两地人口、产业、公共交通和区域服务资源，为跨城地铁以及扬州后续城市线网创造条件。泰州各县市的归属另行讨论，不能简单等同为整体行政区划方案。</p></article>
+</section>
+<section id="research">
+ <div class="section-head"><div><h2>对照线路与研究记录</h2><p>把现实工程作为检验方案的参考，而不是照搬。</p></div></div>
+ <div class="review-grid">
+  <article class="review"><span class="review-type">反面参考</span><h3>宁扬线 S5</h3><p>质疑南京侧花园营防、靖安、黄天荡等外围片区的站点布局与开发依赖；仪征城区覆盖有限，扬州端停在西郊而未深入京华城、明月湖等主要功能区。即使通车，也应问全程出行是否真正便利。</p></article>
+  <article class="review"><span class="review-type">反面参考</span><h3>宁句线 S6</h3><p>句容城区仅少量车站，城市服务覆盖与远郊设站存在失衡。童世界等站点的需求基础及未来兑现、城区增站的边际收益，值得用实际人口、就业和步行可达性比较。</p></article>
+  <article class="review positive"><span class="review-type">正面参考</span><h3>苏虞张线</h3><p>独立城镇组团及高铁枢纽的串联、快慢车和越行站设想有借鉴价值；常熟东南侧线位体现施工成本与老城覆盖的取舍。站点更名、预留及湖东/湖西比选不可混作最终批复。</p></article>
+ </div>
+ <p class="muted fine">以上为对规划方案的个人分析与观点，不是官方客流结论，亦不作无证据的违法指控。</p>
+ <div class="work-grid">
+  <article class="simple-card check-card"><div class="card-head"><h3>后续研究清单</h3><span id="completion" class="counter"></span></div><div id="tasks"></div><small class="muted">状态由 ChatGPT 维护源码，提交后自动更新。</small></article>
+  <article class="simple-card note-card"><div class="card-head"><h3>规划随记</h3></div><div id="notes"></div><p class="fine muted">记录随 Git 版本同步，不在浏览器内编辑。原站浏览器中尚未导出的私人随记可在<a href="https://yangtai-metro-line1.delightfulcord64.chatgpt.site/" target="_blank" rel="noopener">原 OpenAI Sites 工作台</a>导出后另行归档。</p></article>
+ </div>
+ <div class="archive"><h3>资料归档</h3><p>已保存的江都双线比选图，属于历史方案资料，并非最新定稿。公开网站仅列出资料名称；点击进入个人 ChatGPT Library 后按名称查找，原文件及私有标识不公开。</p><div class="archive-links">
+ <a href="https://chatgpt.com/library" target="_blank" rel="noopener"><span>▧</span><div><b>江都双线联合比选.png</b><small>联合方案比较</small></div></a>
+ <a href="https://chatgpt.com/library" target="_blank" rel="noopener"><span>▧</span><div><b>江都双线规划_A.png</b><small>历史备选 A</small></div></a>
+ <a href="https://chatgpt.com/library" target="_blank" rel="noopener"><span>▧</span><div><b>江都双线规划_B.png</b><small>历史备选 B</small></div></a>
+ </div></div>
+</section>
+<footer><span>扬州地铁一号线 · 个人研究 · 非官方规划</span><a data-parent-link href="https://planning-projects.delightfulcord64.chatgpt.site/">返回规划项目</a></footer>
+</main>
+<script src="../workspace.js"></script>
+<script src="./data.js"></script>
+<script src="./app.js"></script>
+</body>
+</html>
