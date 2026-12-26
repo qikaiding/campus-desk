@@ -1,0 +1,31 @@
+{
+  "updated": "2026-12-27",
+  "projects": [
+    {
+      "id": "changzhou-port",
+      "name": "常州港与长江两岸规划",
+      "category": "港口与产业",
+      "region": "常州 · 泰兴",
+      "status": "推进中",
+      "summary": "七圩主港与滨江过船港分工、两岸货运客运体系及常州北部新城。江北已形成方案基线，江南方案 E 待调整。",
+      "next": "先完成通江路复合互通的车道、纵断面、地面接驳与真实线位比选，再推进江南新城方案。",
+      "url": "./changzhou-port/",
+      "updated": "2026-12-26",
+      "legacyUrl": "https://changzhou-yangtze-planning.delightfulcord64.chatgpt.site",
+      "hosting": "GitHub Pages"
+    },
+    {
+      "id": "yangzhou-metro-1",
+      "name": "扬州地铁一号线",
+      "category": "轨道交通",
+      "region": "扬州 · 泰州",
+      "status": "推进中",
+      "summary": "研究扬泰东西向轨道走廊：最新主线规划约 70.7 km，衔接扬州西站、老城、扬州东站、江都及泰州南站；宜陵引出机场支线。",
+      "next": "江都路站位与正式纳入、江都老城盾构、宜陵机场支线接轨、泰州南段及快慢车交路研究。",
+      "url": "../yangtai-metro-line1/",
+      "updated": "2026-12-27",
+      "hosting": "GitHub Pages",
+      "legacyUrl": "https://yangtai-metro-line1.delightfulcord64.chatgpt.site"
+    }
+  ]
+}
