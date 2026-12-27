@@ -62,7 +62,7 @@ function calc(){
 }
 function maps(){
  const cards=`<div class="map-grid">${data.maps.map((m,i)=>`<button class="panel map-tile" data-map="${i}"><img src="${esc(m.file)}" alt="${esc(m.title)}" loading="lazy"><div><h3>${esc(m.title)}</h3><p class="meta">${esc(m.tag)}</p><p>${esc(m.detail)}</p></div></button>`).join("")}</div>`;
- const source=`<div class="panel">${data.resources.map(r=>`<div class="resource"><div><strong>${esc(r.title)}</strong><div class="meta">${esc(r.type)} · ${esc(r.version)}</div><p>${esc(r.detail)}</p></div><a href="${safeLink(r.url)}" target="_blank" rel="noopener" class="button secondary">打开资料</a></div>`).join("")}<div class="resource"><div><strong>规划工作台数据</strong><p>完整任务、决策、记录与资料索引（JSON）。</p></div><a class="button secondary" href="./planning.json" download>下载 JSON</a></div></div>`;
+ const source=`<div class="panel">${data.resources.map(r=>`<div class="resource"><div><strong>${esc(r.title)}</strong><div class="meta">${esc(r.type)} · ${esc(r.version)}</div><p>${esc(r.detail)}</p></div>${r.url?`<a href="${safeLink(r.url)}" target="_blank" rel="noopener" class="button secondary">打开资料</a>`:`<span class="meta">个人 Library</span>`}</div>`).join("")}<div class="resource"><div><strong>规划工作台数据</strong><p>完整任务、决策、记录与资料索引（JSON）。</p></div><a class="button secondary" href="./planning.json" download>下载 JSON</a></div></div>`;
  return heading("地图与资料","保留既有方案图件；F-1 完整互通研究作为历史对照归档。")+
  section("规划地图","四幅原比例图件已本地托管；点击放大、缩小或打开图件。",cards)+section("成果与归档","F-1 交互成果已公开；原始 QGIS / PDF 文件仍保存在 ChatGPT Library，打开需要对应权限。",source);
 }
