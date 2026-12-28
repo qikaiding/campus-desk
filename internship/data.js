@@ -1,7 +1,7 @@
 // Public-safe, manually maintained study and preparation data.
 // No PMS-login-only records, account details, private files or personal identifiers.
 window.INTERNSHIP = {
-  updated: '2026-12-27',
+  updated: '2026-12-28',
   privateHub: 'https://cityu-internship-hub.delightfulcord64.chatgpt.site/',
   pms: 'https://pms.cs.cityu.edu.hk/pms/',
   canvas: 'https://canvas.cityu.edu.hk/',
