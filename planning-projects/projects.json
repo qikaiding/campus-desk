@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27",
+  "updated": "2026-12-29",
   "projects": [
     {
       "id": "changzhou-port",
@@ -7,10 +7,10 @@
       "category": "港口与产业",
       "region": "常州 · 泰兴",
       "status": "推进中",
-      "summary": "七圩主港与滨江过船港分工、两岸货运客运体系及常州北部新城。江北已形成方案基线，江南 E 待调整；F-1 互通已归档为历史对照。",
-      "next": "优先重构东部核心快速出入口、滨江南北向接驳及 B—A 集散段分流，再完成全方向车道、纵断面及真实线位比选。",
+      "summary": "七圩主港与滨江过船港分工、两岸货客体系与北部滨江新城。F-2.3 西部直达为基准，F-2.12V 双幅错层为条件候选；累计 QGIS 工程 190 图层及交互地图已归档。",
+      "next": "联合核对核心互通南侧 CD、主线与系统匝道纵断面，以及西部道路接收和车道连续；保留 F-1 至 F-2.12V 历史方案。",
       "url": "./changzhou-port/",
-      "updated": "2026-12-27",
+      "updated": "2026-12-29",
       "legacyUrl": "https://changzhou-yangtze-planning.delightfulcord64.chatgpt.site",
       "hosting": "GitHub Pages"
     },
