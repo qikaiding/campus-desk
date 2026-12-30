@@ -1,2 +1,4 @@
-scenario,population
-基准,445613
+scenario,residential_far,net_residential_ratio,sqm_per_person,population,employment_land_ha,net_employment_ratio,job_density_per_ha_building_land,jobs,public_service_land_ha,notes
+保守,1.8,0.42,38,307026,1293.87,0.50,80,93159,318.80,concept assumption; not an approved target
+基准,2.2,0.42,32,445613,1293.87,0.50,130,185023,318.80,recommended study baseline only
+上限压力测试,2.6,0.42,28,601868,1293.87,0.50,180,302766,318.80,stress test; not an engineering demand forecast
