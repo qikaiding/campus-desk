@@ -17,6 +17,7 @@ window.INTERNSHIP = {
     ['questions','做面试问题专项训练','求职准备','high','todo','interviews','结合项目与通用练习题；往届材料在原私有站。'],
     ['alerts','定期查看招聘与面试通知','岗位','high','todo','pms','关注邮件与学校系统。'],
     ['siemens-guest-20270114','参加 Siemens Mobility 实习介绍讲座','求职准备','high','todo','prep','2027-01-14（周四）12:00–12:30，BOC-R4057；主题 Introduction of Siemens Mobility Internship Works。了解数字化实习职责、技术要求及申请流程；是否参加以课程安排为准。'],
+    ['ntt-guest-20270121','参加 NTT Com Asia 实习主题讲座','求职准备','high','todo','prep','2027-01-21（周四）12:00–12:30，BOC-R4057；主题 Introduction of NTT Intelligent AI Solutions。重点了解企业 AI 解决方案、工程岗位职责和实习机会；是否参加以课程安排为准。'],
     ['workshop-a','Workshop A · Working Smart','Workshop','medium','done','workshops','已参加；正式考勤以学院记录为准。'],
     ['workshop-b','Workshop B · Employment Contract','Workshop','medium','done','workshops','已参加；正式考勤以学院记录为准。'],
     ['workshop-c','Workshop C · Transition to Workplace','Workshop','medium','done','workshops','已参加；正式考勤和日期待最后核对。'],
