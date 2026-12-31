@@ -1,7 +1,7 @@
 // Public-safe, manually maintained study and preparation data.
 // No PMS-login-only records, account details, private files or personal identifiers.
 window.INTERNSHIP = {
-  updated: '2026-12-28',
+  updated: '2026-12-31',
   privateHub: 'https://cityu-internship-hub.delightfulcord64.chatgpt.site/',
   pms: 'https://pms.cs.cityu.edu.hk/pms/',
   canvas: 'https://canvas.cityu.edu.hk/',
@@ -16,6 +16,7 @@ window.INTERNSHIP = {
     ['shortlist','制定候选岗位清单','岗位','high','todo','pms','先读实际职责，再准备简历及面试。'],
     ['questions','做面试问题专项训练','求职准备','high','todo','interviews','结合项目与通用练习题；往届材料在原私有站。'],
     ['alerts','定期查看招聘与面试通知','岗位','high','todo','pms','关注邮件与学校系统。'],
+    ['siemens-guest-20270114','参加 Siemens Mobility 实习介绍讲座','求职准备','high','todo','prep','2027-01-14（周四）12:00–12:30，BOC-R4057；主题 Introduction of Siemens Mobility Internship Works。了解数字化实习职责、技术要求及申请流程；是否参加以课程安排为准。'],
     ['workshop-a','Workshop A · Working Smart','Workshop','medium','done','workshops','已参加；正式考勤以学院记录为准。'],
     ['workshop-b','Workshop B · Employment Contract','Workshop','medium','done','workshops','已参加；正式考勤以学院记录为准。'],
     ['workshop-c','Workshop C · Transition to Workplace','Workshop','medium','done','workshops','已参加；正式考勤和日期待最后核对。'],
